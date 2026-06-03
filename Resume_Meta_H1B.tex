@@ -1,0 +1,212 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for CV/Resume
+%
+% Original author:
+% Claud D. Park <posquit0.bj@gmail.com>
+% http://www.posquit0.com
+%
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+%
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+
+% A4 paper size by default, use 'letterpaper' for US letter
+\documentclass[11pt, letterpaper]{awesome-cv}
+
+\usepackage{fontspec}
+\usepackage{hyperref}
+\usepackage{lastpage}
+\usepackage{graphicx,calc}
+\usepackage{enumitem}
+\definecolor{link}{RGB}{28,74,238}
+
+\setmainfont{Times New Roman}
+
+% Configure page margins with geometry
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.2cm, footskip=.5cm}
+
+% Color for highlights
+\colorlet{awesome}{awesome-darknight}
+
+% Set false if you don't want to highlight section with awesome color
+\setbool{acvSectionColorHighlight}{true}
+
+% If you would like to change the social information separator from a pipe (|) to something else
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\makeatletter
+\patchcmd{\@sectioncolor}{\color}{\mdseries\color}{}{}
+\makeatother
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+
+\name{Jinyeop}{Song}
+\position{Ph.D. Candidate in Physics and Statistics}
+\email{yeopjin@mit.edu}
+\mobile{(+1) 617-949-1042}
+\homepage{https://jinyeop3110.github.io}
+\address{77 Massachusetts Avenue, Cambridge, MA 02139, USA}
+
+%------------------------------------------------
+\usepackage{CJK}
+%------------------------------------------------
+
+%-------------------------------------------------------------------------------
+
+\begin{document}
+
+% Print the header with above personal informations
+\makecvheader[C]
+
+% Print the footer with 3 arguments(<left>, <center>, <right>)
+\makecvfooter
+{Last updated: \today}
+{Jinyeop Song~~~·~~~Resume for H-1B Application}
+{\thepage \ / \pageref{LastPage}}
+
+%-------------------------------------------------------------------------------
+%	CV/RESUME CONTENT
+%-------------------------------------------------------------------------------
+
+\cvsection{Education}
+\begin{cventries}
+
+\cventry
+{Ph.D. Candidate in Physics and Statistics} % Degree
+{\textsemibold{Massachusetts Institute of Technology (MIT)}} % Institution
+{77 Massachusetts Avenue, Cambridge, MA 02139, USA} % Location
+{08/01/2020 -- 06/30/2026 (Expected)} % Date(s)
+{
+  \begin{cvitems}
+    \item GPA: 4.8/5.0
+    \item Supervisor: Prof. Jeff Gore (Department of Physics)
+    \item Thesis: ``Emergent Phenomena in Large Language Models and Microbial Communities''
+    \item \textbf{Relevant coursework}: Machine Learning (6.867), Deep Learning (6.S898), Statistical Learning Theory (9.520), Reinforcement Learning (6.7920), Natural Language Processing (6.864), Computational Biology (6.047)
+  \end{cvitems}
+}
+
+\vspace{1mm}
+
+\cventry
+{B.S. in Physics (Major) and Mathematics (Minor)} % Degree
+{\textsemibold{Korea Advanced Institute of Science and Technology (KAIST)}} % Institution
+{291 Daehak-ro, Yuseong-gu, Daejeon 34141, South Korea} % Location
+{03/01/2014 -- 06/30/2020} % Date(s)
+{
+  \begin{cvitems}
+    \item GPA: 4.16/4.3 (\textit{Summa Cum Laude})
+    \item Korea Presidential Science Scholarship recipient (2014--2020)
+  \end{cvitems}
+}
+\end{cventries}
+
+\vspace{2mm}
+
+%-------------------------------------------------------------------------------
+% QUALIFICATIONS SUMMARY
+%-------------------------------------------------------------------------------
+
+\cvsection{Summary of Qualifications for U.S. Assignment}
+\begin{cvparagraph}
+My research directly addresses core challenges in building advanced AI systems: understanding how large language models scale, how they learn from context, and how to make AI agents more capable and reliable. I have published at top ML venues including ICML (Spotlight), NeurIPS workshops, and TMLR, with work under review at Nature Methods. My technical expertise spans reinforcement learning, transformer architectures, multi-agent systems, and foundation model development---skills directly applicable to research scientist roles at Meta AI. I have hands-on experience training large models, designing RL pipelines, and conducting rigorous empirical studies, combined with strong theoretical foundations from my physics and statistics background.
+\end{cvparagraph}
+
+\vspace{2mm}
+
+%-------------------------------------------------------------------------------
+% PROFESSIONAL EXPERIENCE
+%-------------------------------------------------------------------------------
+
+\input{resume/ProfessionalCarrer_H1B}
+
+\vspace{2mm}
+
+%-------------------------------------------------------------------------------
+% PUBLICATIONS
+%-------------------------------------------------------------------------------
+
+\cvsection{Selected Publications}
+
+{\small\textit{* indicates equal contributions.}}
+
+\vspace{1mm}
+
+\begin{cventries}
+\cventry
+{}
+{}
+{}
+{}
+{
+\begin{cvitemize2}
+    \item \textbf{Song, J.*}, Han, S.*, Argawal, P., \& Gore, J. ``Emergence and Effectiveness of Task Vectors in In-Context Learning: An Encoder Decoder Perspective.'' \textit{ICML 2025} (\textbf{Spotlight}). \href{https://arxiv.org/pdf/2412.12276}{\textcolor{link}{[Link]}}
+    \item \textbf{Song, J.}, Wang, S., Shun, J., \& Zhu, Y. ``Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning.'' \textit{Under Review} (2026). \href{https://jinyeop3110.github.io/assets/pdf/KG_R1_2026.pdf}{\textcolor{link}{[PDF]}}
+    \item \textbf{Song, J.}, Gore, J., \& Kleiman, M. ``Estimating Empowerment of Language Model Agent.'' \textit{ICML 2026}. \href{https://arxiv.org/pdf/2509.22504}{\textcolor{link}{[PDF]}}
+    \item Pearce, T., \& \textbf{Song, J.} ``Reconciling Kaplan and Chinchilla Scaling Laws.'' \textit{Transactions on Machine Learning Research (TMLR)}, 2024. \href{https://arxiv.org/abs/2406.12907}{\textcolor{link}{[Link]}}
+    \item \textbf{Song, J.*}, Liu, Z.*, Tegmark, M., \& Gore, J. ``Resource model for neural scaling law.'' \textit{ICLR 2024, BGPT Workshop}. \href{https://arxiv.org/abs/2402.05164}{\textcolor{link}{[Link]}}
+    \item Ying, A.*, \textbf{Song, J.*}, Cui. H.* et al. ``MethylGPT - Foundational GPT-like model for human methylation data.'' \textit{Under Review at Nature Methods} (2024). \href{https://www.biorxiv.org/content/10.1101/2024.10.30.621013v1}{\textcolor{link}{[Link]}}
+    \item Lee, M.*, Lee, Y. H.*, \textbf{Song, J.*}, et al. ``Deep-learning-based three-dimensional label-free tracking and analysis of immunological synapses of CAR-T cells.'' \textit{eLife}, 9, 2020. \href{https://elifesciences.org/articles/49023}{\textcolor{link}{[Link]}}
+    \item \textbf{Song, J.*}, Jeong, B.S.*, et al. ``Noncovalent antibody catenation on a target surface greatly increases the antigen-binding avidity.'' \textit{eLife}, 9: e81646, 2023. \href{https://elifesciences.org/articles/81646}{\textcolor{link}{[Link]}}
+\end{cvitemize2}
+}
+\end{cventries}
+
+\vspace{2mm}
+
+%-------------------------------------------------------------------------------
+% AWARDS
+%-------------------------------------------------------------------------------
+
+\cvsection{Awards and Honors}
+
+\begin{cvhonors}
+  \cvhonor
+    {MATS Research Fellowship}
+    {Machine Learning Alignment and Theory Scholars}
+    {2025\qquad}
+  \cvhonor
+    {Mokam Research Scholarship}
+    {MIT}
+    {2023\qquad}
+  \cvhonor
+    {Best Oral Presentation Award}
+    {Korean Physical Society}
+    {2023\qquad}
+  \cvhonor
+    {KAIST Presidential Fellowship}
+    {KAIST}
+    {2016\qquad}
+  \cvhonor
+    {Korea Presidential Science Scholarship}
+    {Korean Government (Full undergraduate scholarship)}
+    {2014--2020\qquad}
+  \cvhonor
+    {Excellent Graduate}
+    {KAIST}
+    {2020\qquad}
+\end{cvhonors}
+
+\vspace{2mm}
+
+%-------------------------------------------------------------------------------
+% SKILLS
+%-------------------------------------------------------------------------------
+
+\cvsection{Technical Skills}
+
+\begin{cvparagraph}
+\textbf{Programming Languages}: Python (expert), MATLAB, R, C++ \\
+\textbf{ML/AI Frameworks}: PyTorch, JAX, Hugging Face Transformers, CUDA, DeepSpeed, FSDP \\
+\textbf{Tools \& Infrastructure}: Git, Docker, Slurm, AWS, Weights \& Biases \\
+\textbf{Specialized Skills}: Large language model training and fine-tuning, reinforcement learning (PPO, DPO), transformer architectures, multi-agent systems, knowledge graphs, statistical modeling \\
+\textbf{Languages}: English (fluent), Korean (native), Chinese (elementary)
+\end{cvparagraph}
+
+%-------------------------------------------------------------------------------
+\end{document}

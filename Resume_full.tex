@@ -1,0 +1,147 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for CV/Resume
+%
+% Original author:
+% Claud D. Park <posquit0.bj@gmail.com>
+% http://www.posquit0.com
+%
+% Modifications by:
+% Junjie Yin <yinjunjie98@gmail.com>
+%
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+%
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+
+% A4 paper size by default, use 'letterpaper' for US letter
+\documentclass[11pt, a4paper]{awesome-cv}
+
+
+
+\usepackage{fontspec}
+\usepackage{hyperref}
+\usepackage{lastpage}
+\usepackage{graphicx,calc}
+\definecolor{link}{RGB}{28,74,238}
+
+
+\setmainfont{Times New Roman}
+
+% Configure page margins with geometry
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Color for highlights
+% Awesome Colors: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange, awesome-nephritis, awesome-concrete, awesome-darknight, awesome-SEUgreen
+\colorlet{awesome}{awesome-darknight}
+
+% Set false if you don't want to highlight section with awesome color
+\setbool{acvSectionColorHighlight}{true}
+
+% If you would like to change the social information separator from a pipe (|) to something else
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\makeatletter
+\patchcmd{\@sectioncolor}{\color}{\mdseries\color}{}{}
+\makeatother
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+
+\name{Jinyeop}{Song}
+\position{Ph.D. Candidate in Physics and Statistics{\enskip\cdotp\enskip}}
+\email{yeopjin@mit.edu}
+\mobile{(+1)617-949-1042}
+\homepage{https://jinyeop3110.github.io}
+\address{Boston, MA, USA}
+
+%------------------------------------------------
+\usepackage{CJK}                     %use chinsese
+%------------------------------------------------
+
+
+%-------------------------------------------------------------------------------
+
+\begin{document}
+
+% Print the header with above personal informations
+\makecvheader[C]
+
+% Print the footer with 3 arguments(<left>, <center>, <right>)
+\makecvfooter
+{Last updated: \today}
+{Jinyeop Song~~~·~~~Full CV}
+{\thepage \ / \pageref{LastPage}}
+
+%-------------------------------------------------------------------------------
+%	CV/RESUME CONTENT
+%-------------------------------------------------------------------------------
+
+\cvsection{Education}
+\begin{cventries}
+
+\cventry
+{Ph.D. Candidate in Physics and Statistics - GPA: 4.8/5.0} % Degree
+{\textsemibold{Massachusetts Institute of Technology (MIT)} } % Institution
+{Cambridge, MA, USA} % Location
+{Aug 2020 - June 2026 (Expected)} % Date(s)
+{Supervisor : Jeff Gore}
+
+\vspace{1mm}
+
+\cventry
+{B.S. in Physics (Major) and Math (Minor) - GPA: 4.16/4.3 (\color{text}\textit{Summa Cum Laude})} % Degree
+{\textsemibold{Korea Advanced Institute of Science and Technology}} % Institution
+{Daejeon, Korea} % Location
+{Mar 2014 - Jun 2020} % Date(s)
+{
+}
+\end{cventries}
+
+\vspace{1mm}
+
+\input{resume/ProfessionalCarrer}
+
+\vspace{3mm}
+
+\input{resume/Publications}
+
+\vspace{3mm}
+
+\input{resume/Awards and Honors}
+
+\vspace{3mm}
+
+\input{resume/Teachings_Extra}
+
+\vspace{3mm}
+
+\input{resume/ReviewServing}
+
+\vspace{3mm}
+
+\input{resume/Extracurricular}
+
+\vspace{3mm}
+
+\input{resume/ConferenceAttending}
+
+\vspace{3mm}
+
+% Skills section
+\cvsection{Skills}
+\vspace{1mm}
+{\fontsize{9pt}{11pt}\selectfont
+\noindent\textbf{Programming}: Python, Matlab, R, Github, Torch, Cuda \quad|\quad \textbf{Languages}: English (Fluent), Korean (Native), Chinese (Elementary)
+}
+
+\vspace{5mm}
+
+\input{resume/References.tex}
+
+%-------------------------------------------------------------------------------
+\end{document}

@@ -10,7 +10,9 @@ FILES=(
     "Resume_AI4Science"
     "Resume_coreAI"
     "Resume_genetech"
+    "Resume_LLM_science"
     "Résumé_Bio"
+    "Resume_full"
 )
 
 echo "Compiling resumes..."
