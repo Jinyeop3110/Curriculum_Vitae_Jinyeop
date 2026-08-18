@@ -26,26 +26,16 @@
 \usepackage{hyperref}
 \usepackage{lastpage}
 \usepackage{graphicx,calc}
-\definecolor{link}{RGB}{28,74,238} 
+\definecolor{link}{RGB}{28,74,238}
 
 
 \setmainfont{Times New Roman}
 
 % Configure page margins with geometry
-\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.2cm, footskip=.5cm}
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
 
 % Color for highlights
-% Awesome Colors: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange, awesome-nephritis, awesome-concrete, awesome-darknight, awesome-SEUgreen
 \colorlet{awesome}{awesome-darknight}
-% Uncomment if you would like to specify your own color
-%\definecolor{awesome}{HTML}{4D7C2C}
-
-% Colors for text
-% Uncomment if you would like to specify your own color
-% \definecolor{darktext}{HTML}{414141}
-% \definecolor{text}{HTML}{333333}
-% \definecolor{graytext}{HTML}{5D5D5D}
-% \definecolor{lighttext}{HTML}{999999}
 
 % Set false if you don't want to highlight section with awesome color
 \setbool{acvSectionColorHighlight}{true}
@@ -59,102 +49,89 @@
 
 %-------------------------------------------------------------------------------
 %	PERSONAL INFORMATION
-%	Comment any of the lines below if they are not required
 %-------------------------------------------------------------------------------
-% Available options: circle|rectangle,edge/noedge,left/right
-%\photo[rectangle,noedge,right]{picture.jpg}  
-\name{Jinyeop}{Song}
-\position{\ } 
-
-%\mobile{(+00)123-456-789}
-%\email{yeopjin@mit.edu}
-%\birth{199x}
-%\homepage{http://website.com/}
-%\github{xxxxx.github.io}
-%\linkedin{username}
-%\gitlab{gitlab-id}
-%\stackoverflow{SO-id}{SO-name}
-%\twitter{@twit}
-%\skype{skype-id}
-%\reddit{reddit-id}
-%\extrainfo{extra informations}
-%\location{xxxxxxx, City, Country}
-%\orcid{0000-0002-1234-1234}
-%\researchgate{Name}
 
 \name{Jinyeop}{Song}
-\position{Ph.D. Candidate in Physics and Statistics{\enskip\cdotp\enskip}}
+\position{AI Researcher at Xaira Therapeutics{\enskip\cdotp\enskip}Ph.D. in Physics, MIT}
 \email{yeopjin@mit.edu}
 \mobile{(+1)617-949-1042}
 \homepage{https://jinyeop3110.github.io}
 \address{Boston, MA, USA}
 
-
-
-%------------------------------------------------
-\usepackage{CJK}                     %use chinsese
-%------------------------------------------------
-
-
 %-------------------------------------------------------------------------------
-
-
 
 \begin{document}
 
 % Print the header with above personal informations
-% Give optional argument to change alignment(C: center, L: left, R: right)
 \makecvheader[C]
 
 % Print the footer with 3 arguments(<left>, <center>, <right>)
-% Leave any of these blank if they are not needed
 \makecvfooter
-{Last updated: \today}%{\today}
-{Jinyeop Song~~~·~~~Résumé}%Résumé
-{\thepage \ / \pageref{LastPage}}%{}
+{Last updated: \today}
+{Jinyeop Song~~~·~~~Curriculum Vitae}
+{\thepage \ / \pageref{LastPage}}
 
 %-------------------------------------------------------------------------------
 %	CV/RESUME CONTENT
-%	Each section is imported separately, open each file in turn to modify content
 %-------------------------------------------------------------------------------
-
 
 \cvsection{Education}
 \begin{cventries}
 
 \cventry
-{Ph.D. Candidate in Physics and Statistics - GPA: 4.8/5.0} % Degree
-{\textsemibold{Massachusetts Institute of Technology}} % Institution
+{Ph.D. in Physics and Statistics - GPA: 4.8/5.0} % Degree
+{\textsemibold{Massachusetts Institute of Technology (MIT)} } % Institution
 {Cambridge, MA, USA} % Location
-{Aug 2020 - June 2026 (Expected)} % Date(s)
-{Supervisor : Jeff Gore}
+{08/2020 -- 08/2026} % Date(s)
+{Supervisor : Prof. Jeff Gore. Thesis defended on 08/10/2026.}
 
-\vspace{0mm}
+\vspace{1mm}
 
 \cventry
 {B.S. in Physics (Major) and Math (Minor) - GPA: 4.16/4.3 (\color{text}\textit{Summa Cum Laude})} % Degree
-{\textsemibold{Korea Advanced Institute of Science and Technology}} % Institution
-{Daejeon, Korea} % Location
-{Mar 2014 - Jun 2020} % Date(s)
+{\textsemibold{Korea Advanced Institute of Science and Technology (KAIST)}} % Institution
+{Daejeon, South Korea} % Location
+{03/2014 -- 06/2020} % Date(s)
 {
 }
 \end{cventries}
 
-\vspace{-1mm}
-
-\input{resume/ResearchSummaryAndInterests_Bio}
-
 \vspace{1mm}
 
-\input{resume/ProfessionalCarrer}
+% Detailed immigration-style experience section (exact dates, addresses, responsibilities)
+\input{resume/ProfessionalCarrer_H1B}
 
 \vspace{3mm}
 
-\input{resume/Publications_Bio}
+\input{resume/Publications}
 
 \vspace{3mm}
 
-\input{resume/TeachingAndSkills}
+\input{resume/Patents}
+
+\vspace{3mm}
+
+\input{resume/Awards and Honors}
+
+\vspace{3mm}
+
+\input{resume/Teachings_Extra}
+
+\vspace{3mm}
+
+% Empty placeholder sections — re-enable once filled in
+% (peer review / judging of others' work is strong evidence for EB-1A/NIW petitions)
+%\input{resume/ReviewServing}
+%\vspace{3mm}
+%\input{resume/ConferenceAttending}
+%\vspace{3mm}
+
+% Skills section
+\cvsection{Skills}
+\vspace{1mm}
+{\fontsize{9pt}{11pt}\selectfont
+\noindent\textbf{Programming}: Python, PyTorch, CUDA, Git, MATLAB, R \quad|\quad \textbf{Languages}: English (Fluent), Korean (Native), Chinese (Elementary)
+}
 
 \vspace{5mm}
 
@@ -162,4 +139,3 @@
 
 %-------------------------------------------------------------------------------
 \end{document}
-

@@ -14,6 +14,17 @@ cd /Users/jysong/Desktop/Local_Gits/Resume_Jinyeop_v2
 ./compile.sh
 ```
 
+## Canonical Resume Versions
+
+Maintain exactly these four versions (all listed in `compile.sh`):
+
+- `Resume_full.tex` — complete academic CV (copied to `Resume_Jinyeop.pdf` as the default resume)
+- `Resume_coreAI.tex` — tailored: LLM agents, RL, core AI research
+- `Resume_AI4Science.tex` — tailored: AI for science / biology
+- `Resume_greencard.tex` — immigration (full publications, patents, H1B-style career section)
+
+Do not add new one-off variants in root; retired versions live in `deprecated/`. The website (`Jinyeop3110.github.io/cv.md`) links `Resume_full.pdf`, `Resume_coreAI.pdf`, and `Resume_AI4Science.pdf` — copy fresh PDFs to its `assets/pdf/` after recompiling.
+
 ## Project Structure
 
 - `*.tex` files in root are the main resume files
@@ -47,8 +58,10 @@ Authors. ``Title'' \textit{Venue} (Year). \href{URL}{\textcolor{link}{[Link]}}
 
 ### Author Formatting
 - Bold your name: `\textbf{Song, J.}`
-- Equal contribution: `\textbf{Song, J.*}`
+- Co-first authors: add a superscript dagger marker, e.g. `\textbf{Song, J.$^{\dagger}$}` or `Doe, A.$^{\dagger}$`
+- Do not add a marker when there is a single first author.
 - Use `\&` before last author
+- Add or preserve a short legend near the publication list when markers appear, e.g. `$\dagger$ denotes co-first authors.`
 
 ### Link Labels
 - `[PDF]` for direct PDF links

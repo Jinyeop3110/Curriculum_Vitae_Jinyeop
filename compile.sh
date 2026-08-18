@@ -7,12 +7,10 @@ BUILD_DIR="build"
 mkdir -p "$BUILD_DIR"
 
 FILES=(
-    "Resume_AI4Science"
-    "Resume_coreAI"
-    "Resume_genetech"
-    "Resume_LLM_science"
-    "Résumé_Bio"
     "Resume_full"
+    "Resume_coreAI"
+    "Resume_AI4Science"
+    "Resume_greencard"
 )
 
 echo "Compiling resumes..."
@@ -37,6 +35,9 @@ for file in "${FILES[@]}"; do
         echo "  Warning: ${file}.pdf not generated"
     fi
 done
+
+# Full CV doubles as the default/basic resume
+cp Resume_full.pdf Resume_Jinyeop.pdf
 
 echo ""
 echo "Done! Generated PDFs:"
